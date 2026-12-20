@@ -6,7 +6,7 @@ I build responsive, user-friendly interfaces with JavaScript and React.
 
 ## Projects
 
-- **[Tienda React](https://tiendareactlt.netlify.app)** · [code](https://github.com/KrommoLT/tienda-react)
+- **[Tienda React](https://tiendareactlt.netlify.app)** · [code](https://github.com/KrommoLT/TiendaReact)
   Demo store with product search, category filter and a shopping cart saved in localStorage. Built with React, Vite and the DummyJSON API.
 - **[Pokédex API](https://pokedapi.netlify.app/)** · [code](https://github.com/KrommoLT/pokedex-api)
   Pokédex with search and detail view, built with vanilla JavaScript and PokeAPI.
